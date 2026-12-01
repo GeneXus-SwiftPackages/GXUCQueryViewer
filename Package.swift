@@ -10,8 +10,8 @@ let package = Package(
 			targets: ["GXUCQueryViewerWrapper"])
 	],
 	dependencies: [
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.0"),
-		.package(url: "https://github.com/GeneXus-SwiftPackages/GXGAM.git", exact: "5.0.0")
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXCoreUI.git", exact: "5.0.4"),
+		.package(url: "https://github.com/GeneXus-SwiftPackages/GXGAM.git", exact: "5.0.4")
 	],
 	targets: [
 		.target(name: "GXUCQueryViewerWrapper",
@@ -23,8 +23,8 @@ let package = Package(
 				path: "Sources"),
 		.binaryTarget(
 			name: "GXUCQueryViewer",
-			url: "https://pkgs.genexus.dev/iOS/releases/GXUCQueryViewer-5.0.0.xcframework.zip",
-			checksum: "3eee51fa71f8b17a8b48b1939c06b158e7d559a91e48a8c792f1482d0c41ba1e"
+			url: "https://pkgs.genexus.dev/iOS/releases/GXUCQueryViewer-5.0.4.xcframework.zip",
+			checksum: "6c723d7e3a8d280d914421a35f03b407bac0ea773db9a4115253f6cd9e3426e9"
 		)
 	]
 )
